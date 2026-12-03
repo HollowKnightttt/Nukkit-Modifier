@@ -1,0 +1,5 @@
+name: nukkit-modifier
+main: cv.nukkit.modifier.Main
+version: "${pom.version}"
+api: ["1.1.0"]
+load: STARTUP
